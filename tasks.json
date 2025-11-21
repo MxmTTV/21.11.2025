@@ -1,0 +1,19 @@
+{
+  "tasks": {
+    "1": {
+      "id": 1,
+      "url": [
+        "https://ya.ru",
+        "https://httpstat.us/404",
+        "https://example.com"
+      ],
+      "is_done": false,
+      "status": {
+        "https://example.com": "available",
+        "https://httpstat.us/404": "unavaliable",
+        "https://ya.ru": "available"
+      }
+    }
+  },
+  "next_id": 2
+}
